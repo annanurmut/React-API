@@ -1,0 +1,57 @@
+.App {
+  text-align: center;
+  background-color: #1e1e1e;
+  min-height: 100vh;
+  padding-top: 30px;
+}
+
+/* LOGO */
+.App-logo {
+  height: 160px;
+  pointer-events: none;
+}
+
+/* animasi logo (tetap boleh dipakai) */
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin 10s linear infinite;
+  }
+}
+
+/* TITLE */
+.title {
+  color: white;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* CARD CONTAINER */
+.card {
+  background: white;
+  width: 320px;
+  margin: auto;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: left;
+}
+
+/* ITEM LIST */
+.item {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+/* ANIMASI ROTATE */
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

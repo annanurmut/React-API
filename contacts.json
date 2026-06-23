@@ -1,0 +1,14 @@
+{
+  "contacts": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "telp": "08123456789"
+    },
+    {
+      "id": 2,
+      "name": "Alex AAA",
+      "telp": "082112341234"
+    }
+  ]
+}
